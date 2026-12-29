@@ -20,10 +20,10 @@ rather know.
 
 ## Supported versions
 
-None of these repositories publishes releases or tags, so there are no versions to
-support. The latest commit on a repository's default branch is the only state that
-receives fixes; earlier commits are not patched, and neither are forks you hold of
-them.
+`devbox` and `kubebox` publish releases. Fixes land on the default branch and roll into the next release; earlier tags
+are not backported. A repository with no release, and every other repository here,
+receives fixes only on the latest commit of its default branch. Forks you hold are
+not patched.
 
 ## Reporting a vulnerability
 
